@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "veiculos": [
   {
    "id": "s-land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2",
@@ -1188,36 +1188,6 @@
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-90-x-dynamic-hse-awd-automatico/10.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-90-x-dynamic-hse-awd-automatico/11.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-90-x-dynamic-hse-awd-automatico/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "M2",
-   "versao": "3.0 I6 TWNTURBO GASOLINA COUPÉ M SETPTRONIC",
-   "preco": 617950.0,
-   "km": 5800,
-   "combustivel": "Gasolina",
-   "cor": "Cinza",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "4",
-   "portas": 2,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/1.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/2.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/3.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/4.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/5.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/6.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/7.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/8.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/9.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/10.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/11.jpg",
-    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/12.jpg"
    ]
   },
   {
