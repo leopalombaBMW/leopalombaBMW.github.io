@@ -1,172 +1,6 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "veiculos": [
-  {
-   "id": "s-land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2",
-   "tipo": "seminovo",
-   "marca": "Land Rover",
-   "modelo": "DEFENDER",
-   "versao": "3.0 D300 TURBO DIESEL MHEV 110 X-DYNAMIC HSE AWD AUTOMÁTICO",
-   "preco": 678950.0,
-   "km": 5769,
-   "combustivel": "Híbrido",
-   "cor": "Azul",
-   "ano": "2025/2025",
-   "cambio": "Automático",
-   "final_placa": "1",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/1.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/2.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/3.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/4.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/5.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/6.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/7.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/8.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/9.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/10.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/11.jpg",
-    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
-   "preco": 307950.0,
-   "km": 5443,
-   "combustivel": "Flex",
-   "cor": "Azul",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "9",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/1.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/2.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/3.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/4.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/5.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/6.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/7.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/8.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/9.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/10.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/11.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
-   "preco": 279950.0,
-   "km": 34159,
-   "combustivel": "Flex",
-   "cor": "Cinza",
-   "ano": "2025/2025",
-   "cambio": "Automático",
-   "final_placa": "8",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4/1.jpg"
-   ]
-  },
-  {
-   "id": "s-byd-sealion-7-825-kw-eletrico-awd",
-   "tipo": "seminovo",
-   "marca": "BYD",
-   "modelo": "SEALION 7",
-   "versao": "82,5 KW ELETRICO AWD",
-   "preco": 309790.0,
-   "km": 4297,
-   "combustivel": "Elétrico",
-   "cor": "Preto",
-   "ano": "2026/2027",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/1.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X4",
-   "versao": "2.0 16V GASOLINA XDRIVE30I M SPORT STEPTRONIC",
-   "preco": 338890.0,
-   "km": 26484,
-   "combustivel": "Gasolina",
-   "cor": "Preto",
-   "ano": "2024/2025",
-   "cambio": "Automático",
-   "final_placa": "4",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/1.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/2.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/3.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/4.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/5.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/6.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/7.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/8.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/9.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/10.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/11.jpg",
-    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-gp-automatico",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX GP AUTOMÁTICO",
-   "preco": 249950.0,
-   "km": 4500,
-   "combustivel": "Flex",
-   "cor": "Branco",
-   "ano": "2025/2025",
-   "cambio": "Automático",
-   "final_placa": "1",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-gp-automatico/1.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-3",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
-   "preco": 307950.0,
-   "km": 14070,
-   "combustivel": "Flex",
-   "cor": "Cinza",
-   "ano": "2026/2026",
-   "cambio": "Automático",
-   "final_placa": "1",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-3/1.jpg"
-   ]
-  },
   {
    "id": "s-land-rover-range-rover-autobio-3-0-i6-tb-p550e-hib",
    "tipo": "seminovo",
@@ -221,45 +55,18 @@
    "portas": 4,
    "blindagem": null,
    "fotos": [
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/1.jpg"
-   ]
-  },
-  {
-   "id": "s-denza-b5-4wd-3",
-   "tipo": "seminovo",
-   "marca": "Denza",
-   "modelo": "B5",
-   "versao": "4WD",
-   "preco": 439900.0,
-   "km": 5645,
-   "combustivel": "Híbrido",
-   "cor": "Cinza",
-   "ano": "2026/2027",
-   "cambio": "Automático",
-   "final_placa": "3",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/denza-b5-4wd-3/1.jpg"
-   ]
-  },
-  {
-   "id": "s-denza-b5-4wd-2",
-   "tipo": "seminovo",
-   "marca": "Denza",
-   "modelo": "B5",
-   "versao": "4WD",
-   "preco": 429900.0,
-   "km": 9900,
-   "combustivel": "Híbrido",
-   "cor": "Preto",
-   "ano": "2026/2027",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/denza-b5-4wd-2/1.jpg"
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/1.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/2.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/3.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/4.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/5.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/6.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/7.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/8.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/9.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/10.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/11.jpg",
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-5/12.jpg"
    ]
   },
   {
@@ -342,22 +149,22 @@
    ]
   },
   {
-   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-3",
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4",
    "tipo": "seminovo",
    "marca": "BMW",
-   "modelo": "X1",
-   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
-   "preco": 309950.0,
-   "km": 27388,
-   "combustivel": "Gasolina",
-   "cor": "Verde",
-   "ano": "2023/2023",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
+   "preco": 279950.0,
+   "km": 34159,
+   "combustivel": "Flex",
+   "cor": "Cinza",
+   "ano": "2025/2025",
    "cambio": "Automático",
-   "final_placa": "6",
+   "final_placa": "8",
    "portas": 4,
    "blindagem": null,
    "fotos": [
-    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-3/1.jpg"
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4/1.jpg"
    ]
   },
   {
@@ -407,25 +214,6 @@
     "fotos/bmw-ix-eletrico-xdrive50-sport/10.jpg",
     "fotos/bmw-ix-eletrico-xdrive50-sport/11.jpg",
     "fotos/bmw-ix-eletrico-xdrive50-sport/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X1",
-   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I GP STEPTRONIC",
-   "preco": 279950.0,
-   "km": 8645,
-   "combustivel": "Gasolina",
-   "cor": "Prata",
-   "ano": "2026/2026",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/1.jpg"
    ]
   },
   {
@@ -913,36 +701,6 @@
    ]
   },
   {
-   "id": "s-bmw-ix1-eletrico-xdrive30-m-sport",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "iX1",
-   "versao": "ELÉTRICO XDRIVE30 M SPORT",
-   "preco": 339950.0,
-   "km": 39525,
-   "combustivel": "Elétrico",
-   "cor": "Branco",
-   "ano": "2023/2024",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/1.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/2.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/3.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/4.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/5.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/6.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/7.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/8.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/9.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/10.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/11.jpg",
-    "fotos/bmw-ix1-eletrico-xdrive30-m-sport/12.jpg"
-   ]
-  },
-  {
    "id": "s-bmw-x6-m-competition-2",
    "tipo": "seminovo",
    "marca": "BMW",
@@ -1191,6 +949,36 @@
    ]
   },
   {
+   "id": "s-bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "M2",
+   "versao": "3.0 I6 TWNTURBO GASOLINA COUPÉ M SETPTRONIC",
+   "preco": 617950.0,
+   "km": 5800,
+   "combustivel": "Gasolina",
+   "cor": "Cinza",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 2,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/1.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/2.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/3.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/4.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/5.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/6.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/7.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/8.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/9.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/10.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/11.jpg",
+    "fotos/bmw-m2-3-0-i6-twnturbo-gasolina-coupe-m-setptronic-3/12.jpg"
+   ]
+  },
+  {
    "id": "s-bmw-x1-s20i-x-line",
    "tipo": "seminovo",
    "marca": "BMW",
@@ -1218,36 +1006,6 @@
     "fotos/bmw-x1-s20i-x-line/10.jpg",
     "fotos/bmw-x1-s20i-x-line/11.jpg",
     "fotos/bmw-x1-s20i-x-line/12.jpg"
-   ]
-  },
-  {
-   "id": "s-mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic",
-   "tipo": "seminovo",
-   "marca": "MINI",
-   "modelo": "COOPER",
-   "versao": "2.0 16V TWINPOWER GASOLINA JOHN COOPER WORKS 2P STEPTRONIC",
-   "preco": 355950.0,
-   "km": 5532,
-   "combustivel": "Gasolina",
-   "cor": "Branco",
-   "ano": "2025/2025",
-   "cambio": "Automático",
-   "final_placa": "1",
-   "portas": 2,
-   "blindagem": null,
-   "fotos": [
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/1.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/2.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/3.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/4.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/5.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/6.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/7.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/8.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/9.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/10.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/11.jpg",
-    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/12.jpg"
    ]
   },
   {
@@ -1297,25 +1055,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/kia-sportage-1-6-tgdi-mhev-ex-prestige-dct/1.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x6-3-0-twinpower-gasolina-xdrive40i-m-sport-automatico-2",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X6",
-   "versao": "3.0 TWINPOWER GASOLINA XDRIVE40I M SPORT AUTOMÁTICO",
-   "preco": 629890.0,
-   "km": 16920,
-   "combustivel": "Híbrido",
-   "cor": "Cinza",
-   "ano": "2024/2025",
-   "cambio": "Automático",
-   "final_placa": "0",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-x6-3-0-twinpower-gasolina-xdrive40i-m-sport-automatico-2/1.jpg"
    ]
   },
   {
@@ -2445,36 +2184,6 @@
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/10.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/11.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X5",
-   "versao": "3.0 I6 TURBO HÍBRIDO XDRIVE50E M SPORT AUTOMÁTICO",
-   "preco": 839950.0,
-   "km": 100,
-   "combustivel": "Híbrido",
-   "cor": "Preto",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "9",
-   "portas": 4,
-   "blindagem": "Guardian",
-   "fotos": [
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/1.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/2.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/3.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/4.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/5.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/6.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/7.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/8.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/9.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/10.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/11.jpg",
-    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico/12.jpg"
    ]
   },
   {
