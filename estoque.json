@@ -1,6 +1,172 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "veiculos": [
+  {
+   "id": "s-land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2",
+   "tipo": "seminovo",
+   "marca": "Land Rover",
+   "modelo": "DEFENDER",
+   "versao": "3.0 D300 TURBO DIESEL MHEV 110 X-DYNAMIC HSE AWD AUTOMÁTICO",
+   "preco": 678950.0,
+   "km": 5769,
+   "combustivel": "Híbrido",
+   "cor": "Azul",
+   "ano": "2025/2025",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/1.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/2.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/3.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/4.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/5.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/6.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/7.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/8.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/9.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/10.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/11.jpg",
+    "fotos/land-rover-defender-3-0-d300-turbo-diesel-mhev-110-x-dynamic-hse-awd-automatico-2/12.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
+   "preco": 307950.0,
+   "km": 5443,
+   "combustivel": "Flex",
+   "cor": "Azul",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "9",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/1.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/2.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/3.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/4.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/5.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/6.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/7.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/8.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/9.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/10.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/11.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/12.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
+   "preco": 279950.0,
+   "km": 34159,
+   "combustivel": "Flex",
+   "cor": "Cinza",
+   "ano": "2025/2025",
+   "cambio": "Automático",
+   "final_placa": "8",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4/1.jpg"
+   ]
+  },
+  {
+   "id": "s-byd-sealion-7-825-kw-eletrico-awd",
+   "tipo": "seminovo",
+   "marca": "BYD",
+   "modelo": "SEALION 7",
+   "versao": "82,5 KW ELETRICO AWD",
+   "preco": 309790.0,
+   "km": 4297,
+   "combustivel": "Elétrico",
+   "cor": "Preto",
+   "ano": "2026/2027",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/byd-sealion-7-825-kw-eletrico-awd/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X4",
+   "versao": "2.0 16V GASOLINA XDRIVE30I M SPORT STEPTRONIC",
+   "preco": 338890.0,
+   "km": 26484,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2024/2025",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/1.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/2.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/3.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/4.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/5.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/6.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/7.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/8.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/9.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/10.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/11.jpg",
+    "fotos/bmw-x4-2-0-16v-gasolina-xdrive30i-m-sport-steptronic/12.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-gp-automatico",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX GP AUTOMÁTICO",
+   "preco": 249950.0,
+   "km": 4500,
+   "combustivel": "Flex",
+   "cor": "Branco",
+   "ano": "2025/2025",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-320i-2-0-16v-turbo-flex-gp-automatico/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-3",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
+   "preco": 307950.0,
+   "km": 14070,
+   "combustivel": "Flex",
+   "cor": "Cinza",
+   "ano": "2026/2026",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-3/1.jpg"
+   ]
+  },
   {
    "id": "s-land-rover-range-rover-autobio-3-0-i6-tb-p550e-hib",
    "tipo": "seminovo",
@@ -149,22 +315,22 @@
    ]
   },
   {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4",
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-3",
    "tipo": "seminovo",
    "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
-   "preco": 279950.0,
-   "km": 34159,
-   "combustivel": "Flex",
-   "cor": "Cinza",
-   "ano": "2025/2025",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
+   "preco": 339950.0,
+   "km": 1725,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2026/2027",
    "cambio": "Automático",
-   "final_placa": "8",
+   "final_placa": "4",
    "portas": 4,
    "blindagem": null,
    "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4/1.jpg"
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-3/1.jpg"
    ]
   },
   {
@@ -214,6 +380,36 @@
     "fotos/bmw-ix-eletrico-xdrive50-sport/10.jpg",
     "fotos/bmw-ix-eletrico-xdrive50-sport/11.jpg",
     "fotos/bmw-ix-eletrico-xdrive50-sport/12.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I GP STEPTRONIC",
+   "preco": 279950.0,
+   "km": 8645,
+   "combustivel": "Gasolina",
+   "cor": "Prata",
+   "ano": "2026/2026",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/1.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/2.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/3.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/4.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/5.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/6.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/7.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/8.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/9.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/10.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/11.jpg",
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-gp-steptronic/12.jpg"
    ]
   },
   {
@@ -1734,36 +1930,6 @@
     "fotos/land-rover-range-rover-evoque-2-0-p250-flex-r-dynamic-hse-awd-automatico-2/10.jpg",
     "fotos/land-rover-range-rover-evoque-2-0-p250-flex-r-dynamic-hse-awd-automatico-2/11.jpg",
     "fotos/land-rover-range-rover-evoque-2-0-p250-flex-r-dynamic-hse-awd-automatico-2/12.jpg"
-   ]
-  },
-  {
-   "id": "s-toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt",
-   "tipo": "seminovo",
-   "marca": "Toyota",
-   "modelo": "Corolla Cross",
-   "versao": "2.0 VVT-IE FLEX XRX DIRECT SHIFT",
-   "preco": 164950.0,
-   "km": 17085,
-   "combustivel": "Flex",
-   "cor": "Azul",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "5",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/1.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/2.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/3.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/4.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/5.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/6.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/7.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/8.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/9.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/10.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/11.jpg",
-    "fotos/toyota-corolla-cross-1-8-vvt-i-hybrid-flex-xrx-cvt/12.jpg"
    ]
   },
   {
