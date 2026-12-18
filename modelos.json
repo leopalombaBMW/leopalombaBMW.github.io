@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-12",
+ "atualizado": "2026-12-18",
  "modelos": [
   {
    "id": "ix3",
@@ -53,20 +53,7 @@
      "cor_interna": "Sensafin · Café",
      "ano": "2026/2026",
      "preco": 864950,
-     "unidades": 1
-    },
-    {
-     "cor": "Cinza Brooklyn",
-     "cor_interna": "Sensafin · Cognac",
-     "ano": "2026/2026",
-     "preco": 864950,
-     "unidades": 1
-    },
-    {
-     "cor": "Cinza Brooklyn",
-     "cor_interna": "Sensafin · Café",
-     "ano": "2026/2026",
-     "preco": 868950,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -74,45 +61,15 @@
      "cor_interna": "Sensafin · Cognac",
      "ano": "2026/2026",
      "preco": 872592,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Cinza Skyscraper",
-     "cor_interna": "Sensafin · Café",
-     "ano": "2026/2026",
-     "preco": 864950,
-     "blindagem": "Guardian",
-     "unidades": 1
-    },
-    {
-     "cor": "Preto Carbono",
-     "cor_interna": "Sensafin · Preto",
-     "ano": "2026/2026",
-     "preco": 864950,
-     "unidades": 1
-    },
-    {
-     "cor": "Preto Carbono",
-     "cor_interna": "Sensafin · Café",
+     "cor_interna": "Sensafin · Cognac",
      "ano": "2026/2026",
      "preco": 868950,
-     "blindagem": "Master",
-     "unidades": 1
-    },
-    {
-     "cor": "Preto Safira",
-     "cor_interna": "Sensafin · Café",
-     "ano": "2026/2026",
-     "preco": 868950,
-     "blindagem": "Guardian",
-     "unidades": 1
-    },
-    {
-     "cor": "Preto Safira",
-     "cor_interna": "Sensafin · Silverstone",
-     "ano": "2026/2026",
-     "preco": 868950,
-     "blindagem": "Guardian",
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -149,24 +106,18 @@
    ],
    "estoque": [
     {
-     "cor": "Cinza Brooklyn",
+     "cor": "Cinza Skyscraper (M)",
      "cor_interna": "Vernasca · Mocha",
      "ano": "2026/2026",
      "preco": 467950,
-     "unidades": 1
-    },
-    {
-     "cor": "Preto Safira",
-     "cor_interna": "Vernasca · Mocha",
-     "ano": "2026/2026",
-     "preco": 465950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Preto Safira (M)",
      "cor_interna": "Vernasca · Mocha",
      "ano": "2026/2026",
-     "preco": 467950,
+     "preco": 469954,
      "blindagem": "Guardian",
      "unidades": 1
     }
@@ -191,7 +142,8 @@
      "cor": "Preto Carbono",
      "cor_interna": "Merino · Café",
      "ano": "2026/2026",
-     "preco": 1033950,
+     "preco": 1038518,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -228,9 +180,10 @@
    "estoque": [
     {
      "cor": "Azul Artic Race",
-     "cor_interna": "Veganza · Bege Calm",
+     "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
      "preco": 528950,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -245,8 +198,17 @@
      "cor": "Branco Alpino",
      "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
+     "preco": 523950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Branco Alpino",
+     "cor_interna": "Veganza · Marrom Expresso",
+     "ano": "2026/2027",
      "preco": 528950,
-     "unidades": 4
+     "blindagem": null,
+     "unidades": 1
     },
     {
      "cor": "Cinza Brooklyn",
@@ -258,24 +220,26 @@
     },
     {
      "cor": "Cinza Brooklyn",
-     "cor_interna": "Veganza · Marrom Expresso",
+     "cor_interna": "Veganza · Preto",
      "ano": "2026/2027",
-     "preco": 528950,
-     "blindagem": "Carbon",
-     "unidades": 3
+     "preco": 523950,
+     "blindagem": null,
+     "unidades": 1
     },
     {
      "cor": "Cinza Brooklyn",
      "cor_interna": "Veganza · Preto",
      "ano": "2026/2027",
      "preco": 528950,
-     "unidades": 3
+     "blindagem": null,
+     "unidades": 1
     },
     {
      "cor": "Cinza Dune",
-     "cor_interna": "Veganza · Preto",
+     "cor_interna": "Veganza · Bege Calm",
      "ano": "2026/2027",
      "preco": 528950,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -283,6 +247,7 @@
      "cor_interna": "Veganza · Bege Calm",
      "ano": "2026/2027",
      "preco": 528950,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -290,15 +255,15 @@
      "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
      "preco": 528950,
-     "blindagem": "Master",
-     "unidades": 1
+     "blindagem": null,
+     "unidades": 2
     },
     {
      "cor": "Cinza Sophisto",
      "cor_interna": "Veganza · Preto",
      "ano": "2026/2027",
      "preco": 528950,
-     "blindagem": "Master",
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -306,14 +271,15 @@
      "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
      "preco": 528950,
-     "unidades": 2
+     "blindagem": null,
+     "unidades": 1
     },
     {
      "cor": "Preto Safira",
-     "cor_interna": "Veganza · Marrom Expresso",
+     "cor_interna": "Veganza · Preto",
      "ano": "2026/2027",
      "preco": 528950,
-     "blindagem": "Master",
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -337,27 +303,15 @@
      "cor_interna": "Veganza · Preto",
      "ano": "2026/2027",
      "preco": 659950,
-     "unidades": 1
-    },
-    {
-     "cor": "Cinza Brooklyn",
-     "cor_interna": "Veganza · Marrom Expresso",
-     "ano": "2026/2027",
-     "preco": 659950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Cinza Sophisto",
      "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
-     "preco": 659950,
-     "unidades": 1
-    },
-    {
-     "cor": "Cinza Sophisto",
-     "cor_interna": "Veganza · Preto",
-     "ano": "2026/2027",
-     "preco": 659950,
+     "preco": 662346,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -365,7 +319,8 @@
      "cor_interna": "Veganza · Marrom Expresso",
      "ano": "2026/2027",
      "preco": 659950,
-     "unidades": 3
+     "blindagem": null,
+     "unidades": 1
     }
    ]
   },
@@ -385,39 +340,67 @@
    ],
    "estoque": [
     {
-     "cor": "Cinza Brooklyn",
-     "cor_interna": "Veganza · Preto/Preto",
-     "ano": "2026/2026",
-     "preco": 410950,
+     "cor": "Branco Alpino",
+     "cor_interna": "Veganza · Castanea",
+     "ano": "2026/2027",
+     "preco": 415950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Cinza Brooklyn",
      "cor_interna": "Veganza · Preto/Preto",
      "ano": "2026/2027",
-     "preco": 415950,
+     "preco": 413950,
      "blindagem": "Master",
      "unidades": 1
     },
     {
+     "cor": "Cinza Brooklyn",
+     "cor_interna": "Veganza · Preto/Preto",
+     "ano": "2026/2027",
+     "preco": 415950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
      "cor": "Cinza Skyscraper",
      "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
      "preco": 415950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Cinza Skyscraper",
      "cor_interna": "Veganza · Preto/Preto",
      "ano": "2026/2027",
-     "preco": 417878,
+     "preco": 415950,
+     "blindagem": "Guardian",
      "unidades": 1
     },
     {
      "cor": "Preto Safira",
+     "cor_interna": "Veganza · Preto/Preto",
+     "ano": "2026/2027",
+     "preco": 415950,
+     "blindagem": "Guardian",
+     "unidades": 1
+    },
+    {
+     "cor": "Verde Cape York",
      "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
      "preco": 415950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Verde Cape York",
+     "cor_interna": "Veganza · Preto/Preto",
+     "ano": "2026/2027",
+     "preco": 415950,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -436,15 +419,7 @@
     "https://grandbrasil.com.br/wp-content/uploads/2026/09/image-19.webp",
     "https://grandbrasil.com.br/wp-content/uploads/2026/09/image-14.webp"
    ],
-   "estoque": [
-    {
-     "cor": "Cinza Skyscraper",
-     "cor_interna": "Alcantara/Veganza · Preto/Azul",
-     "ano": "2026/2027",
-     "preco": 545950,
-     "unidades": 1
-    }
-   ]
+   "estoque": []
   },
   {
    "id": "x1gp",
@@ -459,7 +434,16 @@
     "https://grandbrasil.com.br/wp-content/uploads/2025/09/foto_03_X1-1024x1024.webp",
     "https://grandbrasil.com.br/wp-content/uploads/2025/09/foto_02_X1-1024x1024.webp"
    ],
-   "estoque": []
+   "estoque": [
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 334950,
+     "blindagem": null,
+     "unidades": 1
+    }
+   ]
   },
   {
    "id": "x1xl",
@@ -491,17 +475,27 @@
    ],
    "estoque": [
     {
-     "cor": "Prata Espacial",
+     "cor": "Azul Portimão",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Branco Alpino",
      "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
-     "preco": 387950,
+     "preco": 389950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Prata Espacial",
-     "cor_interna": "Veganza · Preto",
+     "cor_interna": "Veganza · Branco Smoke",
      "ano": "2026/2027",
-     "preco": 387950,
+     "preco": 389709,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -509,7 +503,32 @@
      "cor_interna": "Veganza · Branco Smoke",
      "ano": "2026/2027",
      "preco": 389950,
+     "blindagem": null,
      "unidades": 1
+    },
+    {
+     "cor": "Prata Espacial",
+     "cor_interna": "Veganza · Castanea",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": "Guardian",
+     "unidades": 2
+    },
+    {
+     "cor": "Prata Espacial",
+     "cor_interna": "Veganza · Castanea",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": null,
+     "unidades": 4
+    },
+    {
+     "cor": "Prata Espacial",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 387950,
+     "blindagem": "Guardian",
+     "unidades": 2
     },
     {
      "cor": "Prata Espacial",
@@ -517,26 +536,19 @@
      "ano": "2026/2027",
      "preco": 389950,
      "blindagem": "Guardian",
-     "unidades": 2
-    },
-    {
-     "cor": "Preto Safira",
-     "cor_interna": "Veganza · Castanea",
-     "ano": "2026/2027",
-     "preco": 389950,
      "unidades": 1
     },
     {
      "cor": "Preto Safira",
      "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
-     "preco": 389950,
+     "preco": 387950,
      "blindagem": "Master",
-     "unidades": 2
+     "unidades": 1
     },
     {
      "cor": "Preto Safira",
-     "cor_interna": "Veganza · Preto",
+     "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
      "preco": 389950,
      "blindagem": "Guardian",
@@ -544,10 +556,42 @@
     },
     {
      "cor": "Preto Safira",
-     "cor_interna": "Veganza · Preto",
+     "cor_interna": "Veganza · Castanea",
      "ano": "2026/2027",
      "preco": 389950,
      "blindagem": "Master",
+     "unidades": 1
+    },
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Veganza · Castanea",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": null,
+     "unidades": 4
+    },
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": "Guardian",
+     "unidades": 3
+    },
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": null,
+     "unidades": 5
+    },
+    {
+     "cor": "Verde Cape York",
+     "cor_interna": "Veganza · Preto",
+     "ano": "2026/2027",
+     "preco": 389950,
+     "blindagem": "Guardian",
      "unidades": 1
     }
    ]
@@ -572,6 +616,7 @@
      "cor_interna": "Full Merino · Laranja Kyalami",
      "ano": "2026/2027",
      "preco": 915950,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -594,7 +639,16 @@
      "cor": "Cinza Brooklyn",
      "cor_interna": "Full Merino · Silverstone",
      "ano": "2026/2027",
+     "preco": 1024343,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Cinza Skyscraper",
+     "cor_interna": "Full Merino · Laranja Kyalami",
+     "ano": "2026/2027",
      "preco": 1022950,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -618,6 +672,7 @@
      "cor_interna": "Vernasca · Mocha",
      "ano": "2025/2026",
      "preco": 514950,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -637,6 +692,38 @@
    ],
    "estoque": [
     {
+     "cor": "Branco Alpino",
+     "cor_interna": "Vernasca · Mocha",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Cinza Skyscraper",
+     "cor_interna": "Vernasca · Preto",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": "Guardian",
+     "unidades": 1
+    },
+    {
+     "cor": "Cinza Skyscraper",
+     "cor_interna": "Vernasca · Preto/Cost. Azul",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": "Carbon",
+     "unidades": 1
+    },
+    {
+     "cor": "Cinza Skyscraper",
+     "cor_interna": "Vernasca · Preto/Cost. Azul",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
      "cor": "Preto Safira",
      "cor_interna": "Vernasca · Mocha",
      "ano": "2026/2026",
@@ -646,9 +733,26 @@
     },
     {
      "cor": "Preto Safira",
-     "cor_interna": "Vernasca · Oyster",
+     "cor_interna": "Vernasca · Mocha",
      "ano": "2026/2026",
      "preco": 391950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Vernasca · Preto",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": null,
+     "unidades": 1
+    },
+    {
+     "cor": "Preto Safira",
+     "cor_interna": "Vernasca · Preto/Cost. Azul",
+     "ano": "2026/2026",
+     "preco": 391950,
+     "blindagem": "Guardian",
      "unidades": 1
     }
    ]
@@ -704,13 +808,15 @@
      "cor_interna": "Vernasca · Preto/Cost. Azul",
      "ano": "2026/2027",
      "preco": 690950,
+     "blindagem": null,
      "unidades": 1
     },
     {
      "cor": "Cinza Brooklyn",
      "cor_interna": "Vernasca · Preto/Cost. Azul",
      "ano": "2026/2027",
-     "preco": 690950,
+     "preco": 692343,
+     "blindagem": null,
      "unidades": 1
     },
     {
@@ -718,6 +824,7 @@
      "cor_interna": "Vernasca · Preto (M Highlight)",
      "ano": "2026/2027",
      "preco": 690950,
+     "blindagem": null,
      "unidades": 1
     }
    ]
@@ -748,15 +855,7 @@
     "https://grandbrasil.com.br/wp-content/uploads/2025/09/f74_mp_m-driving-dynamics_fb.webp",
     "https://grandbrasil.com.br/wp-content/uploads/2025/09/f74_mp_interior_m-sport-seats_fb.webp"
    ],
-   "estoque": [
-    {
-     "cor": "Cinza Brooklyn",
-     "cor_interna": "Alcantara/Veganza · Preto/Azul",
-     "ano": "2025/2026",
-     "preco": 492950,
-     "unidades": 1
-    }
-   ]
+   "estoque": []
   },
   {
    "id": "m135",
