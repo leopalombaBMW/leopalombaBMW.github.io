@@ -2,6 +2,36 @@
  "atualizado": "2026-12-23",
  "veiculos": [
   {
+   "id": "s-ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico",
+   "tipo": "seminovo",
+   "marca": "Ram",
+   "modelo": "RAMPAGE",
+   "versao": "2.0 HURRICANE 4 TURBO GASOLINA R/T 4X4 AUTOMÁTICO",
+   "preco": 279950.0,
+   "km": 6469,
+   "combustivel": "Gasolina",
+   "cor": "Cinza",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "9",
+   "portas": 4,
+   "blindagem": "Newtech",
+   "fotos": [
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/1.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/2.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/3.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/4.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/5.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/6.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/7.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/8.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/9.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/10.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/11.jpg",
+    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/12.jpg"
+   ]
+  },
+  {
    "id": "s-bmw-x3-2-0-twinpower-mhev-xdrive30i-m-sport-steptronic",
    "tipo": "seminovo",
    "marca": "BMW",
@@ -803,36 +833,6 @@
     "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/10.jpg",
     "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/11.jpg",
     "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320I",
-   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
-   "preco": 307950.0,
-   "km": 13174,
-   "combustivel": "Flex",
-   "cor": "Cinza",
-   "ano": "2026/2026",
-   "cambio": "Automático",
-   "final_placa": "6",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/1.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/2.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/3.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/4.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/5.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/6.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/7.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/8.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/9.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/10.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/11.jpg",
-    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/12.jpg"
    ]
   },
   {
