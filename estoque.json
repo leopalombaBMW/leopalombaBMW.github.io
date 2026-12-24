@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "veiculos": [
   {
    "id": "s-ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico",
@@ -860,7 +860,7 @@
    "marca": "Toyota",
    "modelo": "GR COROLLA",
    "versao": "1.6 TURBO GASOLINA CIRCUIT GR-FOUR MANUAL",
-   "preco": 319990.0,
+   "preco": 309990.0,
    "km": 23256,
    "combustivel": "Gasolina",
    "cor": "Preto",
