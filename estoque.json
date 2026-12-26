@@ -2,6 +2,82 @@
  "atualizado": "2026-12-26",
  "veiculos": [
   {
+   "id": "s-porsche-taycan-eletrico",
+   "tipo": "seminovo",
+   "marca": "Porsche",
+   "modelo": "TAYCAN",
+   "versao": "ELÉTRICO",
+   "preco": 499950.0,
+   "km": 10400,
+   "combustivel": "Elétrico",
+   "cor": "Rosa",
+   "ano": "2022/2022",
+   "cambio": "Automático",
+   "final_placa": "5",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/porsche-taycan-eletrico/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-530e-2-0-twinpower-phev-m-sport-automatico-2",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "530E",
+   "versao": "2.0 TWINPOWER PHEV M SPORT AUTOMÁTICO",
+   "preco": 499850.0,
+   "km": 132,
+   "combustivel": "Híbrido",
+   "cor": "Preto",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-530e-2-0-twinpower-phev-m-sport-automatico-2/1.jpg"
+   ]
+  },
+  {
+   "id": "s-land-rover-range-rover-sport-3-0-p550e-phev-autobiography-awd-automatico-2",
+   "tipo": "seminovo",
+   "marca": "Land Rover",
+   "modelo": "RANGE ROVER",
+   "versao": "3.0 P550E PHEV AUTOBIOGRAPHY AWD AUTOMÁTICO",
+   "preco": 1690000.0,
+   "km": 137,
+   "combustivel": "Híbrido",
+   "cor": "Dourado",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "5",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/land-rover-range-rover-sport-3-0-p550e-phev-autobiography-awd-automatico-2/1.jpg"
+   ]
+  },
+  {
+   "id": "s-land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico-2",
+   "tipo": "seminovo",
+   "marca": "Land Rover",
+   "modelo": "RANGE ROVER",
+   "versao": "3.0 P550E PHEV AUTOBIOGRAPHY AWD AUTOMÁTICO",
+   "preco": 1490000.0,
+   "km": 37,
+   "combustivel": "Híbrido",
+   "cor": "Dourado",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico-2/1.jpg"
+   ]
+  },
+  {
    "id": "s-bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-2",
    "tipo": "seminovo",
    "marca": "BMW",
@@ -514,36 +590,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-4/1.jpg"
-   ]
-  },
-  {
-   "id": "s-byd-sealion-7-825-kw-eletrico-awd",
-   "tipo": "seminovo",
-   "marca": "BYD",
-   "modelo": "SEALION 7",
-   "versao": "82,5 KW ELETRICO AWD",
-   "preco": 299950.0,
-   "km": 4297,
-   "combustivel": "Elétrico",
-   "cor": "Preto",
-   "ano": "2026/2027",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/1.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/2.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/3.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/4.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/5.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/6.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/7.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/8.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/9.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/10.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/11.jpg",
-    "fotos/byd-sealion-7-825-kw-eletrico-awd/12.jpg"
    ]
   },
   {
