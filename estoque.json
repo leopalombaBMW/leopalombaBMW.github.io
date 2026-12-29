@@ -1,6 +1,82 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "veiculos": [
+  {
+   "id": "s-porsche-taycan-eletrico",
+   "tipo": "seminovo",
+   "marca": "Porsche",
+   "modelo": "TAYCAN",
+   "versao": "ELÉTRICO",
+   "preco": 499950.0,
+   "km": 10400,
+   "combustivel": "Elétrico",
+   "cor": "Rosa",
+   "ano": "2022/2022",
+   "cambio": "Automático",
+   "final_placa": "5",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/porsche-taycan-eletrico/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-530e-2-0-twinpower-phev-m-sport-automatico-2",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "530E",
+   "versao": "2.0 TWINPOWER PHEV M SPORT AUTOMÁTICO",
+   "preco": 499850.0,
+   "km": 132,
+   "combustivel": "Híbrido",
+   "cor": "Preto",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-530e-2-0-twinpower-phev-m-sport-automatico-2/1.jpg"
+   ]
+  },
+  {
+   "id": "s-land-rover-range-rover-sport-3-0-p550e-phev-autobiography-awd-automatico-2",
+   "tipo": "seminovo",
+   "marca": "Land Rover",
+   "modelo": "RANGE ROVER",
+   "versao": "3.0 P550E PHEV AUTOBIOGRAPHY AWD AUTOMÁTICO",
+   "preco": 1690000.0,
+   "km": 137,
+   "combustivel": "Híbrido",
+   "cor": "Dourado",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "5",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/land-rover-range-rover-sport-3-0-p550e-phev-autobiography-awd-automatico-2/1.jpg"
+   ]
+  },
+  {
+   "id": "s-land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico-2",
+   "tipo": "seminovo",
+   "marca": "Land Rover",
+   "modelo": "RANGE ROVER",
+   "versao": "3.0 P550E PHEV AUTOBIOGRAPHY AWD AUTOMÁTICO",
+   "preco": 1490000.0,
+   "km": 37,
+   "combustivel": "Híbrido",
+   "cor": "Dourado",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico-2/1.jpg"
+   ]
+  },
   {
    "id": "s-bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-2",
    "tipo": "seminovo",
@@ -731,7 +807,18 @@
    "portas": 4,
    "blindagem": null,
    "fotos": [
-    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/1.jpg"
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/1.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/2.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/3.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/4.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/5.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/6.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/7.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/8.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/9.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/10.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/11.jpg",
+    "fotos/bmw-x3-3-0-twinpower-mhev-m50-xdrive-steptronic-4/12.jpg"
    ]
   },
   {
@@ -811,36 +898,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic/1.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "320 I",
-   "versao": "2.0 16V TURBO FLEX SPORT GP AUTOMÁTICO",
-   "preco": 229790.0,
-   "km": 21003,
-   "combustivel": "Flex",
-   "cor": "Cinza",
-   "ano": "2023/2024",
-   "cambio": "Automático",
-   "final_placa": "7",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/1.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/2.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/3.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/4.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/5.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/6.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/7.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/8.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/9.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/10.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/11.jpg",
-    "fotos/bmw-320-i-2-0-16v-turbo-flex-sport-gp-automatico/12.jpg"
    ]
   },
   {
@@ -1257,36 +1314,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-3/1.jpg"
-   ]
-  },
-  {
-   "id": "s-volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic",
-   "tipo": "seminovo",
-   "marca": "Volvo",
-   "modelo": "XC60",
-   "versao": "2.0 T8 RECHARGE ULTRA AWD GEARTRONIC",
-   "preco": 348950.0,
-   "km": 28993,
-   "combustivel": "Híbrido",
-   "cor": "Cinza",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "0",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/1.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/2.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/3.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/4.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/5.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/6.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/7.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/8.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/9.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/10.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/11.jpg",
-    "fotos/volvo-xc60-2-0-t8-recharge-ultra-awd-geartronic/12.jpg"
    ]
   },
   {
