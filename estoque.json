@@ -1,6 +1,207 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "veiculos": [
+  {
+   "id": "s-bmw-x4-3-0-twinpower-gasolina-m40i-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X4",
+   "versao": "3.0 TWINPOWER GASOLINA M40I STEPTRONIC",
+   "preco": 529950.0,
+   "km": 18000,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2024/2025",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 4,
+   "blindagem": "Carbon",
+   "fotos": [
+    "fotos/bmw-x4-3-0-twinpower-gasolina-m40i-steptronic/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X3",
+   "versao": "2.0 16V HÍBRIDO X LINE XDRIVE30E STEPTRONIC",
+   "preco": 349950.0,
+   "km": 42000,
+   "combustivel": "Híbrido",
+   "cor": "Cinza",
+   "ano": "2024/2024",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": "Guardian",
+   "fotos": [
+    "fotos/bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-6",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
+   "preco": 309900.0,
+   "km": 10000,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2026/2026",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-6/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-5",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
+   "preco": 399950.0,
+   "km": 3000,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2025/2026",
+   "cambio": "Automático",
+   "final_placa": "7",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-5/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x6-3-0-twinpower-gasolina-xdrive40i-m-sport-automatico-3",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X6",
+   "versao": "3.0 TWINPOWER GASOLINA XDRIVE40I M SPORT AUTOMÁTICO",
+   "preco": 649950.0,
+   "km": 23000,
+   "combustivel": "Híbrido",
+   "cor": "Preto",
+   "ano": "2023/2024",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x6-3-0-twinpower-gasolina-xdrive40i-m-sport-automatico-3/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x3-2-0-16v-hibrido-m-sport-xdrive30e-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X3",
+   "versao": "2.0 16V HÍBRIDO M SPORT XDRIVE30E STEPTRONIC",
+   "preco": 389950.0,
+   "km": 21000,
+   "combustivel": "Híbrido",
+   "cor": "Preto",
+   "ano": "2024/2024",
+   "cambio": "Automático",
+   "final_placa": "7",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x3-2-0-16v-hibrido-m-sport-xdrive30e-steptronic/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-7",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X5",
+   "versao": "3.0 I6 TURBO HÍBRIDO XDRIVE50E M SPORT AUTOMÁTICO",
+   "preco": 599950.0,
+   "km": 17000,
+   "combustivel": "Híbrido",
+   "cor": "Marrom",
+   "ano": "2025/2025",
+   "cambio": "Automático",
+   "final_placa": "7",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x5-3-0-i6-turbo-hibrido-xdrive50e-m-sport-automatico-7/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-4",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
+   "preco": 259950.0,
+   "km": 15000,
+   "combustivel": "Gasolina",
+   "cor": "Prata",
+   "ano": "2023/2024",
+   "cambio": "Automático",
+   "final_placa": "4",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-4/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X1",
+   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
+   "preco": 289950.0,
+   "km": 15000,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2024/2025",
+   "cambio": "Automático",
+   "final_placa": "3",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "320I",
+   "versao": "2.0 16V TURBO FLEX M SPORT AUTOMÁTICO",
+   "preco": 307950.0,
+   "km": 13174,
+   "combustivel": "Flex",
+   "cor": "Cinza",
+   "ano": "2026/2026",
+   "cambio": "Automático",
+   "final_placa": "6",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/1.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/2.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/3.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/4.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/5.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/6.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/7.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/8.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/9.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/10.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/11.jpg",
+    "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico-7/12.jpg"
+   ]
+  },
   {
    "id": "s-porsche-taycan-eletrico",
    "tipo": "seminovo",
@@ -222,36 +423,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/bmw-x6-3-0-twinpower-gasolina-xdrive40i-m-sport-automatico-2/1.jpg"
-   ]
-  },
-  {
-   "id": "s-land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0",
-   "tipo": "seminovo",
-   "marca": "Land Rover",
-   "modelo": "RANGE ROVER SPORT",
-   "versao": "3.0 P550E PHEV AUTOBIOGRAPHY AWD AUTOMÁTICO",
-   "preco": 799950.0,
-   "km": 25100,
-   "combustivel": "Híbrido",
-   "cor": "Cinza",
-   "ano": "2025/2025",
-   "cambio": "Automático",
-   "final_placa": "9",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/1.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/2.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/3.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/4.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/5.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/6.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/7.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/8.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/9.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/10.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/11.jpg",
-    "fotos/land-rover-range-rover-sport-land-rover-range-rover-sport-dynamic-hse-3-0/12.jpg"
    ]
   },
   {
@@ -879,25 +1050,6 @@
     "fotos/land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico/10.jpg",
     "fotos/land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico/11.jpg",
     "fotos/land-rover-range-rover-3-0-p550e-phev-autobiography-awd-automatico/12.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X1",
-   "versao": "2.0 16V TURBO GASOLINA SDRIVE20I M SPORT STEPTRONIC",
-   "preco": 289950.0,
-   "km": 15000,
-   "combustivel": "Gasolina",
-   "cor": "Preto",
-   "ano": "2024/2025",
-   "cambio": "Automático",
-   "final_placa": "3",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic/1.jpg"
    ]
   },
   {
@@ -2293,36 +2445,6 @@
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/10.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/11.jpg",
     "fotos/land-rover-defender-3-0-d350-turbo-diesel-mhev-130-x-awd-automatico/12.jpg"
-   ]
-  },
-  {
-   "id": "s-toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico",
-   "tipo": "seminovo",
-   "marca": "Toyota",
-   "modelo": "HILUX SW4",
-   "versao": "2.8 D-4D TURBO DIESEL SRX PLATINUM 7L 4X4 AUTOMÁTICO",
-   "preco": 287950.0,
-   "km": 40875,
-   "combustivel": "Diesel",
-   "cor": "Cinza",
-   "ano": "2023/2024",
-   "cambio": "Automático",
-   "final_placa": "9",
-   "portas": 4,
-   "blindagem": null,
-   "fotos": [
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/1.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/2.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/3.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/4.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/5.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/6.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/7.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/8.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/9.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/10.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/11.jpg",
-    "fotos/toyota-hilux-sw4-2-8-d-4d-turbo-diesel-srx-platinum-7l-4x4-automatico/12.jpg"
    ]
   },
   {
