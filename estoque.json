@@ -2,44 +2,6 @@
  "atualizado": "2026-12-30",
  "veiculos": [
   {
-   "id": "s-bmw-x4-3-0-twinpower-gasolina-m40i-steptronic",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X4",
-   "versao": "3.0 TWINPOWER GASOLINA M40I STEPTRONIC",
-   "preco": 529950.0,
-   "km": 18000,
-   "combustivel": "Gasolina",
-   "cor": "Preto",
-   "ano": "2024/2025",
-   "cambio": "Automático",
-   "final_placa": "1",
-   "portas": 4,
-   "blindagem": "Carbon",
-   "fotos": [
-    "fotos/bmw-x4-3-0-twinpower-gasolina-m40i-steptronic/1.jpg"
-   ]
-  },
-  {
-   "id": "s-bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic",
-   "tipo": "seminovo",
-   "marca": "BMW",
-   "modelo": "X3",
-   "versao": "2.0 16V HÍBRIDO X LINE XDRIVE30E STEPTRONIC",
-   "preco": 349950.0,
-   "km": 42000,
-   "combustivel": "Híbrido",
-   "cor": "Cinza",
-   "ano": "2024/2024",
-   "cambio": "Automático",
-   "final_placa": "2",
-   "portas": 4,
-   "blindagem": "Guardian",
-   "fotos": [
-    "fotos/bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic/1.jpg"
-   ]
-  },
-  {
    "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-6",
    "tipo": "seminovo",
    "marca": "BMW",
