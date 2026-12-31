@@ -1,6 +1,93 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "veiculos": [
+  {
+   "id": "s-jeep-compass-2-0-hurricane-4-turbo-gasolina-blackhawk-at9",
+   "tipo": "seminovo",
+   "marca": "Jeep",
+   "modelo": "COMPASS",
+   "versao": "2.0 HURRICANE 4 TURBO GASOLINA BLACKHAWK AT9",
+   "preco": 149950.0,
+   "km": 14000,
+   "combustivel": "Gasolina",
+   "cor": "Cinza",
+   "ano": "2024/2025",
+   "cambio": "Automático",
+   "final_placa": "8",
+   "portas": 4,
+   "blindagem": null,
+   "fotos": [
+    "fotos/jeep-compass-2-0-hurricane-4-turbo-gasolina-blackhawk-at9/1.jpg"
+   ]
+  },
+  {
+   "id": "s-mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic",
+   "tipo": "seminovo",
+   "marca": "MINI",
+   "modelo": "COOPER",
+   "versao": "2.0 16V TWINPOWER GASOLINA JOHN COOPER WORKS 2P STEPTRONIC",
+   "preco": 355950.0,
+   "km": 5532,
+   "combustivel": "Gasolina",
+   "cor": "Branco",
+   "ano": "2025/2025",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 2,
+   "blindagem": null,
+   "fotos": [
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/1.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/2.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/3.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/4.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/5.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/6.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/7.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/8.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/9.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/10.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/11.jpg",
+    "fotos/mini-cooper-2-0-16v-twinpower-gasolina-john-cooper-works-2p-steptronic/12.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x4-3-0-twinpower-gasolina-m40i-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X4",
+   "versao": "3.0 TWINPOWER GASOLINA M40I STEPTRONIC",
+   "preco": 529950.0,
+   "km": 18000,
+   "combustivel": "Gasolina",
+   "cor": "Preto",
+   "ano": "2024/2025",
+   "cambio": "Automático",
+   "final_placa": "1",
+   "portas": 4,
+   "blindagem": "Carbon",
+   "fotos": [
+    "fotos/bmw-x4-3-0-twinpower-gasolina-m40i-steptronic/1.jpg"
+   ]
+  },
+  {
+   "id": "s-bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic",
+   "tipo": "seminovo",
+   "marca": "BMW",
+   "modelo": "X3",
+   "versao": "2.0 16V HÍBRIDO X LINE XDRIVE30E STEPTRONIC",
+   "preco": 349950.0,
+   "km": 42000,
+   "combustivel": "Híbrido",
+   "cor": "Cinza",
+   "ano": "2024/2024",
+   "cambio": "Automático",
+   "final_placa": "2",
+   "portas": 4,
+   "blindagem": "Guardian",
+   "fotos": [
+    "fotos/bmw-x3-2-0-16v-hibrido-x-line-xdrive30e-steptronic/1.jpg"
+   ]
+  },
   {
    "id": "s-bmw-x1-2-0-16v-turbo-gasolina-sdrive20i-m-sport-steptronic-6",
    "tipo": "seminovo",
@@ -276,36 +363,6 @@
    "blindagem": null,
    "fotos": [
     "fotos/bmw-320i-2-0-16v-turbo-flex-m-sport-automatico/1.jpg"
-   ]
-  },
-  {
-   "id": "s-ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico",
-   "tipo": "seminovo",
-   "marca": "Ram",
-   "modelo": "RAMPAGE",
-   "versao": "2.0 HURRICANE 4 TURBO GASOLINA R/T 4X4 AUTOMÁTICO",
-   "preco": 269950.0,
-   "km": 6469,
-   "combustivel": "Gasolina",
-   "cor": "Cinza",
-   "ano": "2025/2026",
-   "cambio": "Automático",
-   "final_placa": "9",
-   "portas": 4,
-   "blindagem": "Newtech",
-   "fotos": [
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/1.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/2.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/3.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/4.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/5.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/6.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/7.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/8.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/9.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/10.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/11.jpg",
-    "fotos/ram-rampage-2-0-hurricane-4-turbo-gasolina-r-t-4x4-automatico/12.jpg"
    ]
   },
   {
